@@ -1,0 +1,165 @@
+body{
+    font-family: 'Times New Romans';
+    background-color:rgb(236, 188, 236);
+    color:rgb(29, 8, 8);
+    text-align: center;
+h4{
+    color: #5c035c;
+     font-size: 35px;
+}
+h3{
+    color: #120212;
+}
+    h1{
+        color: rgb(251, 243, 251);
+    }
+h2{
+    text-align: center;
+    color: #19081a;
+}
+}
+#ProfilePicture{
+    width: 100%;
+    height: 100vh;
+    background-size: cover;
+    background-position: right;
+    border-top-left-radius: 100vh;
+    border-bottom-left-radius: 100vh;
+    border-top-right-radius: 100vh;
+    border-bottom-right-radius: 100vh;
+;
+}
+#article-1{
+
+      background-color: rgb(12, 4, 4);
+}
+article-1{
+    color: aqua;
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 45px;
+    padding-left: 8%;
+    padding-left: 8%;
+}
+.logo{
+    color: white;
+    font-size: 35px;
+    letter-spacing: 1px;
+    cursor: pointer;
+}
+span{
+    color: #731d63;
+
+}
+nav ul li{
+    list-style-type: none;
+    display: inline-block;
+    padding: 10px 25px;
+
+}
+nav ul li a{
+    color: rgb(198, 32, 32);
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: capitalize;
+
+}
+nav ul li a:hover{
+    color: #0f080f;
+    transition: .4s;
+}
+.btn{
+    background-color: #79213d;
+    color: rgb(237, 228, 228);
+    text-decoration: none;
+    border: 2px solid transparent;
+    font-weight: bold;
+    padding: 10px 25px;
+    border-radius: 30px;
+    transition: transform .4s;
+}
+.btn:hover{
+    transform: scale(1.2);
+
+}
+.content{
+    position: absolute;
+    top: 50%;
+    left: 4%;
+    transform: translateY(-50);
+}
+h1{
+    color: rgb(20, 7, 7);
+    margin: 20px 0px 20px;
+    font-size: 75px;
+}
+.card{
+    height: 450px;
+    width: 355px;
+    padding: 15px 20px;
+    background: #a67cae;
+    border-radius: 20px;
+    margin: 15px; 
+    position: relative;
+    overflow: hidden;
+    text-align: left;
+    color: #0f080f;
+
+}
+.edu-border-box {
+    border: 3px solid #731d63; 
+    border-radius: 15px;
+    padding: 30px;
+    background-color: rgba(255, 255, 255, 0.3); 
+    max-width: 800px;
+    margin: 0 auto; 
+}
+#Cert{
+    height: 250px;
+    width: 350px;
+}
+#medal{
+    height: 100px;
+    width: 350px;
+}
+#Welcome-header{
+     position: fixed;       
+      top: 0;               
+      left: 0;
+      width: 100%;           
+      background-color: #371d37;
+      color: rgb(136, 81, 81);
+      padding: 0px;
+      text-align: center;
+      z-index: 1000;   
+}
+#About{
+    border: 3px solid #731d63; 
+    border-radius: 15px;
+    padding: 30px;
+    background-color: rgba(255, 255, 255, 0.3); 
+    max-width: 800px;
+    margin: 0 auto; 
+
+}
+#Contact{
+    border: 3px solid #731d63; 
+    border-radius: 15px;
+    padding: 30px;
+    background-color: rgba(255, 255, 255, 0.3); 
+    max-width: 800px;
+    margin: 0 auto; 
+}
+.achieve-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+#Python{
+     height: 250px;
+    width: 350px;
+}
